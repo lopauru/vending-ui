@@ -1,0 +1,234 @@
+{
+  "categories": [
+    {
+      "key": "bebidas",
+      "name": "Bebidas",
+      "color": "#00bcd4",
+      "products": [
+        {
+          "id": "coca-500",
+          "name": "Coca Cola 500ml",
+          "price": 2.5,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "can"
+          }
+        },
+        {
+          "id": "fanta-500",
+          "name": "Fanta 500ml",
+          "price": 2.2,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "can"
+          }
+        },
+        {
+          "id": "sprite-500",
+          "name": "Sprite 500ml",
+          "price": 2.2,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "can"
+          }
+        },
+        {
+          "id": "coca-15",
+          "name": "Coca Cola 1.5L",
+          "price": 3.9,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "bottle"
+          }
+        },
+        {
+          "id": "light-500",
+          "name": "Coca Zero 500ml",
+          "price": 2.5,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "can"
+          }
+        },
+        {
+          "id": "agua-500",
+          "name": "Agua 500ml",
+          "price": 1.2,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "bottle"
+          }
+        },
+        {
+          "id": "jugo-naranja",
+          "name": "Jugo Naranja 1L",
+          "price": 3.1,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "bottle"
+          }
+        },
+        {
+          "id": "jugo-durazno",
+          "name": "Jugo Durazno 1L",
+          "price": 3.1,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "bottle"
+          }
+        },
+        {
+          "id": "cola-2l",
+          "name": "Coca Cola 2L",
+          "price": 4.5,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "bottle"
+          }
+        }
+      ]
+    },
+    {
+      "key": "desayunos",
+      "name": "Desayunos",
+      "color": "#ff7aa2",
+      "products": [
+        {
+          "id": "kellogg-frosted",
+          "name": "Frosted Flakes",
+          "price": 5.4,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "box"
+          }
+        },
+        {
+          "id": "lucky-charms",
+          "name": "Lucky Charms",
+          "price": 5.9,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "box"
+          }
+        },
+        {
+          "id": "cocoa-puffs",
+          "name": "Cocoa Puffs",
+          "price": 5.4,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "box"
+          }
+        },
+        {
+          "id": "froot-loops",
+          "name": "Froot Loops",
+          "price": 5.6,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "box"
+          }
+        },
+        {
+          "id": "fitness",
+          "name": "Fitness",
+          "price": 4.9,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "box"
+          }
+        },
+        {
+          "id": "capn-crunch",
+          "name": "Capn Crunch",
+          "price": 5.7,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "box"
+          }
+        },
+        {
+          "id": "granola",
+          "name": "Granola GO Lean",
+          "price": 6.1,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "box"
+          }
+        },
+        {
+          "id": "raisin-bran",
+          "name": "Raisin Bran",
+          "price": 5.2,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "box"
+          }
+        },
+        {
+          "id": "corn-flakes",
+          "name": "Corn Flakes",
+          "price": 4.7,
+          "image": "/images/coca-cola.png",
+          "dimensions": {
+            "heightCm": 40,
+            "widthCm": 30,
+            "depthCm": 30,
+            "type": "box"
+          }
+        }
+      ]
+    }
+  ]
+}
